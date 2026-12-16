@@ -2,7 +2,7 @@
   "sites": [
     { "key": "ffzy",    "name": "影视 | 非凡资源",     "type": 1, "api": "https://api.ffzyapi.com/api.php/provide/vod",     "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 },
     { "key": "lzi",     "name": "影视 | 量子资源",     "type": 1, "api": "https://cj.lziapi.com/api.php/provide/vod",       "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 },
-    { "key": "dyttzy",  "name": "影视 | 电影天堂资源", "type": 1, "api": "shturl.cc/IGGCN4c7IJeoCtvl9DRGWoU0Kg4BZJZrvl4J5", "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 },
+    { "key": "dyttzy",  "name": "影视 | 电影天堂资源", "type": 1, "api": "https://caiji.dyttzyapi.com/api.php/provide/vod", "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 },
     { "key": "guangsu", "name": "影视 | 光速资源",     "type": 1, "api": "https://api.guangsuapi.com/api.php/provide/vod",  "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 },
     { "key": "subo",    "name": "影视 | 素博资源",     "type": 1, "api": "https://subocaiji.com/api.php/provide/vod",       "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 }
   ],
