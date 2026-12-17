@@ -1,12 +1,11 @@
 {
   "sites": [
-    { "key": "ffzy",    "name": "影视 | 非凡资源",     "type": 1, "api": "https://bfzyapi.com/api.php/provide/vod/from/bfzym3ug",     "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 },
-    { "key": "lzi",     "name": "影视 | 量子资源",     "type": 1, "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",     "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 },
+     { "key": "lzi",     "name": "影视 | 量子资源",     "type": 1, "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",     "ext": "", "kind": "json", "searchable": 1, "quickSearch": 1 },
   ],
   "lives": [
     {
       "Name": "广东移动(内网)",
-      "URL": "https://cj.ffzyapi.com/api.php/provide/vod/from/ffm3u8",
+      "URL": "https://raw.githubusercontent.com/wang2011/333/main/zb.txt",
       "EPG": "",
       "Logo": "",
       "Headers": {},
